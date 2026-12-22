@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "updated": "2026-12-22",
+  "note": "公共语言包发布源。简体（CN）与繁体（TC）均可下载；工具默认从 GitHub 发布页读取最新版本与资产 SHA-256（不消耗 API 额度），失败时才退回 GitHub API。若经常触发 API 限流（匿名每小时 60 次），可在顶层 personal_access_token 填入 GitHub 令牌。工具只提取压缩档内的 LanguagePack 并验证 SHA-256，不执行包内程序。",
+  "personal_access_token": "",
+  "sources": [
+    {
+      "id": "tuz1sa_jp2cn",
+      "name": "AzurPromiliaJP2CN（日服简中，GitHub）",
+      "type": "github_release",
+      "enabled": true,
+      "language": "CN",
+      "target": "JP",
+      "api_url": "https://api.github.com/repos/Tuz1sa/AzurPromiliaJP2CN/releases/latest",
+      "html_url": "https://github.com/Tuz1sa/AzurPromiliaJP2CN/releases",
+      "asset_regex": "Complete-Win-x64\\.zip$",
+      "version_regex": "v([0-9]+(?:\\.[0-9]+)+)",
+      "pack_dir_hint": "App/LanguagePack",
+      "note": "社区现成包（日服简中工具 + 简体语言包，MIT，基于 idiotbaka/AzurPromiliaJP2TC）。工具仅下载并提取其中的 LanguagePack，不执行包内任何程序。"
+    },
+    {
+      "id": "idiotbaka_jp2tc",
+      "name": "AzurPromiliaJP2TC（日服繁中，GitHub）",
+      "type": "github_release",
+      "enabled": true,
+      "language": "TC",
+      "target": "JP",
+      "api_url": "https://api.github.com/repos/idiotbaka/AzurPromiliaJP2TC/releases/latest",
+      "html_url": "https://github.com/idiotbaka/AzurPromiliaJP2TC/releases",
+      "asset_regex": "Full-TC[0-9]+\\.zip$",
+      "version_regex": "TC([0-9]{6,10})",
+      "pack_dir_hint": "LanguagePack",
+      "note": "社区现成包（日服繁中工具 + 繁体语言包，MIT）。工具仅下载并提取其中的 LanguagePack，不执行包内任何程序。"
+    }
+  ]
+}
